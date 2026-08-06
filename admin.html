@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin | Awaken Nation</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+    .page-hero{background:linear-gradient(rgba(0,35,102,.85),rgba(0,35,102,.85)),url("photo_2026-08-06_01-07-03.jpg");}
+    .contact-form{background:white; box-shadow:0 15px 40px rgba(0,0,0,.12);}
+    .table-wrap{background:white; border-radius:15px; padding:25px; box-shadow:0 10px 30px rgba(0,0,0,.1); overflow-x:auto;}
+    .member-badge{display:inline-block; padding:4px 12px; border-radius:20px; font-size:12px; font-weight:600; text-transform:uppercase;}
+    .badge-member{background:#f0f0f0; color:#555;}
+    .badge-admin{background:#FFD700; color:#002366;}
+    .logout-btn{margin-top:20px;}
+</style>
+</head>
+<body>
+
+<header>
+<div class="top-bar">
+<div class="container top-content">
+<div><i class="fa-solid fa-location-dot"></i> Kitwe town YMCA, Zambia</div>
+<div>
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+</div>
+</div>
+<nav>
+<div class="container nav-container">
+<div class="logo">
+      <img src="m1.jpg" alt="Awaken Nation Logo">
+      <div class="logo-text">
+        <span class="church-name" style="white-space:nowrap;">Awaken Nation</span><br>
+        <span class="church-sub">Rising in Power</span>
+      </div>
+    </div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="pastor.html">Man of God</a></li>
+<li><a href="ministries.html">Ministries</a></li>
+<li><a href="media.html">Media</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="giving.html">Give</a></li>
+<li><a href="resources.html">Resources</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="menu-btn"><i class="fa-solid fa-bars"></i></div>
+</div>
+</nav>
+</header>
+
+<section class="page-hero">
+<div class="container">
+<h1>Admin Panel</h1>
+<p>Secure area for administrators to view member data.</p>
+</div>
+</section>
+
+<!-- Admin Login -->
+<section class="section" id="adminLoginSection">
+<div class="container">
+<div class="section-heading">
+<h2>Admin Login</h2>
+</div>
+<div class="contact-form" style="max-width:500px; margin:auto;">
+<form class="contact-form" id="adminLoginForm">
+<label>Admin Email</label><input type="email" name="email" placeholder="Admin email" required>
+<label>Password</label><input type="password" name="password" placeholder="Admin password" required>
+<button type="submit" class="btn" style="width:100%;">Login</button>
+</form>
+</div>
+</div>
+</section>
+
+<!-- Admin Dashboard -->
+<section class="service-section" id="adminDashboardSection" style="display:none;">
+<div class="container">
+<div class="section-heading white">
+<h2>Admin Dashboard: <span id="adminName">Admin</span></h2>
+<p style="color:#ccc;">All registered members of Awaken Nation.</p>
+</div>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Full Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Gender</th>
+<th>D.O.B.</th>
+<th>Address</th>
+<th>City</th>
+<th>Occupation</th>
+<th>Role</th>
+<th>Registered</th>
+</tr>
+</thead>
+<tbody id="membersTableBody">
+<tr><td colspan="11" style="text-align:center;">Loading members...</td></tr>
+</tbody>
+</table>
+</div>
+
+<div style="text-align:center;">
+<button class="btn blue logout-btn" id="adminLogoutBtn"><i class="fa-solid fa-sign-out-alt"></i> Log Out</button>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container footer-grid">
+<div>
+<h3>Awaken Nation</h3>
+<p>Awakening generations through the Word of God, Prayer, Worship and Kingdom Purpose.</p>
+<div class="social" style="margin-top:15px;">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+</div>
+<div>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="about.html">About Us</a></li>
+<li><a href="pastor.html">Our Man of God</a></li>
+<li><a href="ministries.html">Ministries</a></li>
+<li><a href="media.html">Sermons &amp; Messages</a></li>
+<li><a href="giving.html">Giving</a></li>
+</ul>
+</div>
+<div>
+<h3>Sunday Services</h3>
+<ul>
+<li><a href="#">Sunday Worship - 08:00 AM</a></li>
+<li><a href="#">Bible Study - Wed 17:30</a></li>
+<li><a href="#">Prayer Night - Fri 18:00</a></li>
+<li><a href="visit.html">Plan Your Visit</a></li>
+</ul>
+</div>
+<div class="newsletter">
+<h3>Subscribe</h3>
+<p>Get the latest announcements &amp; updates.</p>
+<form>
+<input type="email" placeholder="Your email address" required>
+<button type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="copyright">
+<div class="container">
+<p>&copy; 2025 Awaken Nation. All rights reserved. | Kitwe, Zambia</p>
+</div>
+</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+

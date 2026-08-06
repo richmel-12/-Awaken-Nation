@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merchandise Store | Awaken Nation</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+    .page-hero{background:linear-gradient(rgba(0,35,102,.85),rgba(0,35,102,.85)),url("photo_2026-08-06_01-07-50.jpg");}
+    .cart-icon{position:relative;}
+    .cart-badge{position:absolute; top:-8px; right:-8px; background:#FFD700; color:#002366; border-radius:50%; padding:2px 7px; font-size:12px; font-weight:700;}
+</style>
+</head>
+<body>
+
+<header>
+<div class="top-bar">
+<div class="container top-content">
+<div><i class="fa-solid fa-location-dot"></i> Kitwe town YMCA, Zambia</div>
+<div>
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+</div>
+</div>
+<nav>
+<div class="container nav-container">
+<div class="logo">
+      <img src="m1.jpg" alt="Awaken Nation Logo">
+      <div class="logo-text">
+        <span class="church-name" style="white-space:nowrap;">Awaken Nation</span><br>
+        <span class="church-sub">Rising in Power</span>
+      </div>
+    </div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="pastor.html">Man of God</a></li>
+<li><a href="store.html">Store</a></li>
+<li><a href="media.html">Media</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="giving.html">Give</a></li>
+<li><a href="#cart" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i><span class="cart-badge" id="cartCount">0</span></a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="menu-btn"><i class="fa-solid fa-bars"></i></div>
+</div>
+</nav>
+</header>
+
+<section class="page-hero">
+<div class="container">
+<h1>Church Store</h1>
+<p>Apparel, books and resources.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="section-heading">
+<h2>Apparel</h2>
+</div>
+<div class="cards-grid">
+<div class="card store-item">
+<div class="card-body"><span class="tag">Apparel</span><h3>Awaken Nation T-Shirt</h3><img src="m1.jpg" alt="T-Shirt" style="margin:15px 0;"><div class="price">K150</div><button class="btn add-to-cart" style="width:100%;">Add to Cart</button></div>
+</div>
+<div class="card store-item">
+<div class="card-body"><span class="tag">Apparel</span><h3>Apostolic Hoodie</h3><img src="m1.jpg" alt="Hoodie" style="margin:15px 0;"><div class="price">K250</div><button class="btn add-to-cart" style="width:100%;">Add to Cart</button></div>
+</div>
+<div class="card store-item">
+<div class="card-body"><span class="tag">Apparel</span><h3>Kingdom Cap</h3><img src="m1.jpg" alt="Cap" style="margin:15px 0;"><div class="price">K80</div><button class="btn add-to-cart" style="width:100%;">Add to Cart</button></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="scripture section">
+<div class="container">
+<h2 style="color:#002366; font-size:32px; margin-bottom:20px;">Books</h2>
+<div class="cards-grid">
+<div class="card store-item">
+<div class="card-body"><span class="tag">Book</span><h3>The Awakening</h3><p>Devotional • By Our Man of God</p><div class="price">K120</div><button class="btn add-to-cart" style="width:100%;">Add to Cart</button></div>
+</div>
+<div class="card store-item">
+<div class="card-body"><span class="tag">Book</span><h3>Radiant Identity</h3><p>Women's Study • Hardcover</p><div class="price">K150</div><button class="btn add-to-cart" style="width:100%;">Add to Cart</button></div>
+</div>
+<div class="card store-item">
+<div class="card-body"><span class="tag">Book</span><h3>A Man of Purpose</h3><p>Men's Study • Paperback</p><div class="price">K110</div><button class="btn add-to-cart" style="width:100%;">Add to Cart</button></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Cart / Checkout -->
+<section id="cart" class="service-section">
+<div class="container">
+<div class="section-heading white">
+<h2>Checkout</h2>
+<p style="color:#ccc;">Complete your order below.</p>
+</div>
+<div class="contact-form" style="max-width:700px; margin:auto; background:white;">
+<form class="contact-form" id="orderForm">
+<label>Full Name</label><input type="text" name="full_name" placeholder="Your name" required>
+<label>Phone</label><input type="tel" name="phone" placeholder="Phone number" required>
+<label>Delivery Address</label><input type="text" name="address" placeholder="Address" required>
+<input type="hidden" name="order_details" id="orderDetails" value="">
+<label>Payment Method</label>
+<select name="payment_method">
+<option>Mobile Money</option>
+<option>Card Payment</option>
+<option>Pay at Church</option>
+</select>
+<button type="submit" class="btn" style="width:100%;">Place Order</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container footer-grid">
+<div>
+<h3>Awaken Nation</h3>
+<p>Awakening generations through the Word of God, Prayer, Worship and Kingdom Purpose.</p>
+<div class="social" style="margin-top:15px;">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+</div>
+<div>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="about.html">About Us</a></li>
+<li><a href="pastor.html">Our Man of God</a></li>
+<li><a href="ministries.html">Ministries</a></li>
+<li><a href="media.html">Sermons &amp; Messages</a></li>
+<li><a href="giving.html">Giving</a></li>
+</ul>
+</div>
+<div>
+<h3>Sunday Services</h3>
+<ul>
+<li><a href="#">Sunday Worship - 08:00 AM</a></li>
+<li><a href="#">Bible Study - Wed 17:30</a></li>
+<li><a href="#">Prayer Night - Fri 18:00</a></li>
+<li><a href="visit.html">Plan Your Visit</a></li>
+</ul>
+</div>
+<div class="newsletter">
+<h3>Subscribe</h3>
+<p>Get the latest announcements &amp; updates.</p>
+<form>
+<input type="email" placeholder="Your email address" required>
+<button type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="copyright">
+<div class="container">
+<p>&copy; 2025 Awaken Nation. All rights reserved. | Kitwe, Zambia</p>
+</div>
+</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
